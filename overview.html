@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About The Academy - MS Academy</title>
+    <meta name="description" content="Learn about MS Academy and what we offer to e-commerce entrepreneurs">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Cairo:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+    <style>
+        .highlight-box {
+            background: rgba(255, 159, 28, 0.05);
+            border-right: 3px solid var(--color-accent-primary);
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+
+        .custom-list {
+            list-style: none;
+            padding: 0;
+            margin: 1.5rem 0;
+        }
+
+        .custom-list li {
+            position: relative;
+            padding-inline-start: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .custom-list li::before {
+            content: '◆';
+            color: var(--color-accent-primary);
+            position: absolute;
+            left: 0;
+            top: 5px;
+            font-size: 0.8rem;
+        }
+
+        /* Adjust bullet position for RTL */
+        html[dir="rtl"] .custom-list li::before {
+            left: auto;
+            right: 0;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="background-container">
+        <canvas id="particleCanvas"></canvas>
+        <div class="gradient-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.jpg" alt="MS Academy" class="logo-image">
+                <span class="logo-text">MS ACADEMY</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="overview.html" class="active" data-i18n="nav.overview">Overview</a></li>
+                <li><a href="about.html" data-i18n="nav.about">About</a></li>
+                <li><a href="register.html" data-i18n="nav.register">Register</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <a href="register.html" class="nav-cta" data-i18n="nav.getStarted">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Content Section -->
+    <section class="page-section">
+        <div class="page-container">
+            <div class="page-header">
+                <div class="premium-badge">
+                    <span class="badge-dot"></span>
+                    <span data-i18n="overview.badge">Academy Definition</span>
+                </div>
+                <h1 class="page-title">
+                    <span class="title-primary" data-i18n="overview.title_primary">What does the</span>
+                    <span class="title-accent" data-i18n="overview.title_accent">Academy Offer?</span>
+                </h1>
+            </div>
+
+            <div class="about-text">
+                <div class="visual-card" style="margin-bottom: 3rem;">
+                    <p style="font-size: 1.2rem; line-height: 1.8; color: var(--color-white);"
+                        data-i18n="overview.intro">
+                        We are an academy specialized in e-commerce and digital entrepreneurship...
+                    </p>
+                </div>
+
+                <div class="grid-2">
+                    <div class="feature-card">
+                        <h3 class="feature-title" style="color: var(--color-accent-primary);"
+                            data-i18n="overview.method_title">Our Methodology</h3>
+                        <p class="feature-description" style="color: var(--color-white);"
+                            data-i18n="overview.method_desc">
+                            We provide focused in-person courses...
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3 class="feature-title" style="color: var(--color-accent-primary);"
+                            data-i18n="overview.tools_title">We don't just teach "tools"</h3>
+                        <ul class="custom-list">
+                            <li data-i18n="overview.tools_li1">How to think like an entrepreneur</li>
+                            <li data-i18n="overview.tools_li2">How to analyze the market and competition</li>
+                            <li data-i18n="overview.tools_li3">How to make correct decisions based on numbers</li>
+                            <li data-i18n="overview.tools_li4">How to turn knowledge into results</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="feature-card">
+                        <h3 class="feature-title" style="color: var(--color-accent-primary);"
+                            data-i18n="overview.program_title">Our programs rely on:</h3>
+                        <ul class="custom-list">
+                            <li data-i18n="overview.program_li1">Step-by-step practical training</li>
+                            <li data-i18n="overview.program_li2">Real examples from the market</li>
+                            <li data-i18n="overview.program_li3">Simplifying complex concepts</li>
+                            <li data-i18n="overview.program_li4">Building a mindset of growth</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3 class="feature-title" style="color: var(--color-accent-primary);"
+                            data-i18n="overview.target_title">The Academy is for those who:</h3>
+                        <ul class="custom-list">
+                            <li data-i18n="overview.target_li1">Want to enter the world of e-commerce correctly</li>
+                            <li data-i18n="overview.target_li2">Wish to develop their current project</li>
+                            <li data-i18n="overview.target_li3">Looking for practical content</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="about-cta" style="margin-top: 4rem;">
+                    <h2 class="cta-heading" data-i18n="overview.cta_text">We don't sell courses...</h2>
+                    <h2 class="title-accent" style="font-size: 2.5rem; margin-bottom: 2rem;"
+                        data-i18n="overview.cta_accent">We build entrepreneurs.</h2>
+
+                    <div class="cta-buttons">
+                        <a href="register.html" class="btn-primary">
+                            <span data-i18n="overview.cta_btn">Start Your Journey Now</span>
+                            <span class="btn-glow"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="pages.js"></script>
+    <script src="languages.js"></script>
+</body>
+
+</html>

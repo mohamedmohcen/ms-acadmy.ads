@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MS Academy - Unlock Your Future Growth</title>
+    <meta name="description"
+        content="Premium business and e-commerce academy for ambitious entrepreneurs seeking exponential growth through strategic education and mentorship.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="background-container">
+        <canvas id="particleCanvas"></canvas>
+        <div class="gradient-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.jpg" alt="MS Academy" class="logo-image">
+                <span class="logo-text">MS ACADEMY</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="overview.html" data-i18n="nav.overview">Overview</a></li>
+                <li><a href="about.html" data-i18n="nav.about">About</a></li>
+                <li><a href="register.html" data-i18n="nav.register">Register</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <a href="register.html" class="nav-cta" data-i18n="nav.getStarted">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="premium-badge">
+                <span class="badge-dot"></span>
+                PREMIUM RELEASE
+            </div>
+
+            <h1 class="hero-headline">
+                <span class="headline-primary" data-i18n="hero.unlock">Unlock your</span>
+                <span class="headline-accent" data-i18n="hero.future">future growth</span>
+            </h1>
+
+            <p class="hero-description" data-i18n="hero.desc">
+                Through perpetual investment strategies that outperform the market
+            </p>
+
+            <div class="hero-cta">
+                <a href="register.html" class="btn-primary">
+                    <span data-i18n="hero.start">Start Your Journey</span>
+                    <span class="btn-glow"></span>
+                </a>
+                <a href="about.html" class="btn-secondary">
+                    <span data-i18n="hero.explore">Explore Programs</span>
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label" data-i18n="hero.members">Elite Members</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number">$2.4B+</div>
+                    <div class="stat-label" data-i18n="hero.revenue">Revenue Generated</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label" data-i18n="hero.success">Success Rate</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span class="scroll-text" data-i18n="scroll">Scroll to explore</span>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="languages.js"></script>
+</body>
+
+</html>

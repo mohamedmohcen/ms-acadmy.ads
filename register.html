@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - MS Academy</title>
+    <meta name="description"
+        content="Join the MS Academy community of entrepreneurs and unlock your potential with our premium business academy programs.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="background-container">
+        <canvas id="particleCanvas"></canvas>
+        <div class="gradient-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.jpg" alt="MS Academy" class="logo-image">
+                <span class="logo-text">MS ACADEMY</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="overview.html" data-i18n="nav.overview">Overview</a></li>
+                <li><a href="about.html" data-i18n="nav.about">About</a></li>
+                <li><a href="register.html" class="active" data-i18n="nav.register">Register</a></li>
+                <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <a href="register.html" class="nav-cta" data-i18n="nav.getStarted">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Registration Section -->
+    <section class="page-section">
+        <div class="page-container">
+            <div class="page-header">
+                <div class="premium-badge">
+                    <span class="badge-dot"></span>
+                    <span data-i18n="nav.register">Register</span>
+                </div>
+                <h1 class="page-title">
+                    <span class="title-primary" data-i18n="register.title_primary">Begin Your</span>
+                    <span class="title-accent" data-i18n="register.title_accent">MS Academy Journey</span>
+                </h1>
+                <p class="page-subtitle" data-i18n="register.subtitle">
+                    Join thousands of successful entrepreneurs who transformed their business through our premium
+                    programs
+                </p>
+            </div>
+
+            <div class="registration-content">
+                <!-- Registration Form -->
+                <div class="registration-form-container">
+                    <form class="registration-form" id="registrationForm">
+                        <div class="form-section">
+                            <h3 class="form-section-title" data-i18n="register.personal_info">Personal Information</h3>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName" data-i18n="register.fname">First Name</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName" data-i18n="register.lname">Last Name</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" data-i18n="register.email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone" data-i18n="register.phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3 class="form-section-title" data-i18n="register.program_selection">Program Selection</h3>
+
+                            <div class="form-group">
+                                <label for="program" data-i18n="register.choose_program">Choose Your Program</label>
+                                <select id="program" name="program" required>
+                                    <option value="" data-i18n="register.choose_program">Select a program</option>
+                                    <option value="foundation">Foundation Program - $2,997</option>
+                                    <option value="advanced">Advanced Mastery - $7,997</option>
+                                    <option value="elite">Elite Mentorship - $19,997</option>
+                                    <option value="platinum">Platinum Partnership - $49,997</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="experience" data-i18n="register.exp_level">Business Experience Level</label>
+                                <select id="experience" name="experience" required>
+                                    <option value="">Select your level</option>
+                                    <option value="beginner">Beginner (0-1 years)</option>
+                                    <option value="intermediate">Intermediate (1-3 years)</option>
+                                    <option value="advanced">Advanced (3-5 years)</option>
+                                    <option value="expert">Expert (5+ years)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3 class="form-section-title" data-i18n="register.additional_info">Additional Information
+                            </h3>
+
+                            <div class="form-group">
+                                <label for="goals" data-i18n="register.goals">What are your primary business
+                                    goals?</label>
+                                <textarea id="goals" name="goals" rows="4"
+                                    placeholder="Tell us about your aspirations..."></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="terms" required>
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-text" data-i18n="register.terms">I agree to the Terms &
+                                        Conditions and Privacy
+                                        Policy</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-text" data-i18n="register.newsletter">Subscribe to exclusive
+                                        updates and premium
+                                        content</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-primary form-submit">
+                            <span data-i18n="register.submit">Complete Registration</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Benefits Sidebar -->
+                <div class="registration-benefits">
+                    <div class="benefits-card">
+                        <h3 class="benefits-title" data-i18n="register.benefits_title">What You'll Get</h3>
+
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-content">
+                                <h4 data-i18n="register.benefit1">Lifetime Access</h4>
+                                <p>Unlimited access to all course materials and future updates</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-content">
+                                <h4 data-i18n="register.benefit2">Expert Mentorship</h4>
+                                <p>Direct guidance from industry leaders and successful entrepreneurs</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-content">
+                                <h4 data-i18n="register.benefit3">Exclusive Community</h4>
+                                <p>Network with ambitious members and build valuable connections</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-content">
+                                <h4 data-i18n="register.benefit4">Proven Strategies</h4>
+                                <p>Battle-tested frameworks that generated $2.4B+ in revenue</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-content">
+                                <h4 data-i18n="register.benefit5">Certificate of Completion</h4>
+                                <p>Recognized credential to showcase your expertise</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guarantee-card">
+                        <div class="guarantee-icon">🛡️</div>
+                        <h4 data-i18n="register.guarantee">30-Day Money-Back Guarantee</h4>
+                        <p data-i18n="register.guarantee_desc">If you're not completely satisfied, we'll refund your
+                            investment—no questions asked.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="pages.js"></script>
+    <script src="languages.js"></script>
+</body>
+
+</html>

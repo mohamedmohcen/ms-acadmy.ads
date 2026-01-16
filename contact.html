@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - MS Academy</title>
+    <meta name="description"
+        content="Get in touch with MS Academy. We're here to answer your questions and help you begin your journey to business excellence.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="background-container">
+        <canvas id="particleCanvas"></canvas>
+        <div class="gradient-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.jpg" alt="MS Academy" class="logo-image">
+                <span class="logo-text">MS ACADEMY</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="overview.html" data-i18n="nav.overview">Overview</a></li>
+                <li><a href="about.html" data-i18n="nav.about">About</a></li>
+                <li><a href="register.html" data-i18n="nav.register">Register</a></li>
+                <li><a href="contact.html" class="active" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <a href="register.html" class="nav-cta" data-i18n="nav.getStarted">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="page-section">
+        <div class="page-container">
+            <div class="page-header">
+                <div class="premium-badge">
+                    <span class="badge-dot"></span>
+                    <span data-i18n="nav.contact">Contact</span>
+                </div>
+                <h1 class="page-title">
+                    <span class="title-primary" data-i18n="contact.title_primary">Let's Start a</span>
+                    <span class="title-accent" data-i18n="contact.title_accent">Conversation</span>
+                </h1>
+                <p class="page-subtitle" data-i18n="contact.subtitle">
+                    Have questions? We're here to help you take the first step toward transforming your business
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName" data-i18n="contact.form_name">Full Name</label>
+                            <input type="text" id="contactName" name="name" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail" data-i18n="contact.form_email">Email Address</label>
+                            <input type="email" id="contactEmail" name="email" required placeholder="john@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactPhone" data-i18n="contact.form_phone">Phone Number (Optional)</label>
+                            <input type="tel" id="contactPhone" name="phone" placeholder="+1 (555) 000-0000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject" data-i18n="contact.form_subject">Subject</label>
+                            <select id="contactSubject" name="subject" required>
+                                <option value="">Select a topic</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="programs">Program Information</option>
+                                <option value="partnership">Partnership Opportunities</option>
+                                <option value="support">Technical Support</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage" data-i18n="contact.form_message">Your Message</label>
+                            <textarea id="contactMessage" name="message" rows="6" required
+                                placeholder="Tell us how we can help you..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary form-submit">
+                            <span data-i18n="contact.submit">Send Message</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3 class="info-title" data-i18n="contact.info_title">Contact Information</h3>
+
+                        <div class="info-item">
+                            <div class="info-icon">📧</div>
+                            <div class="info-content">
+                                <h4 data-i18n="register.email">Email</h4>
+                                <a href="mailto:mohcenschoool@gmail.com">mohcenschoool@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">📱</div>
+                            <div class="info-content">
+                                <h4 data-i18n="register.phone">Phone</h4>
+                                <a href="tel:0514563928">051 456 3928</a><br>
+                                <a href="tel:0557123560">055 712 3560</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div class="info-content">
+                                <h4>Headquarters</h4>
+                                <p>123 Business Avenue<br>San Francisco, CA 94102<br>United States</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">🕐</div>
+                            <div class="info-content">
+                                <h4>Business Hours</h4>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM PST<br>Saturday - Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-card">
+                        <h3 class="social-title" data-i18n="contact.follow_us">Follow Us</h3>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/ms-academy" target="_blank" class="social-link"
+                                aria-label="Instagram">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <a href="https://www.facebook.com/ms-academy" target="_blank" class="social-link"
+                                aria-label="Facebook">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="faq-card">
+                        <h3 class="faq-title" data-i18n="contact.quick_answers">Quick Answers</h3>
+                        <div class="faq-item">
+                            <h4>Response Time</h4>
+                            <p>We typically respond within 24 hours during business days.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Need Immediate Help?</h4>
+                            <p>Check our <a href="#" class="inline-link">FAQ section</a> for instant answers to common
+                                questions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="pages.js"></script>
+    <script src="languages.js"></script>
+</body>
+
+</html>
